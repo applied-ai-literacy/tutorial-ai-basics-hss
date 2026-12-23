@@ -2,6 +2,8 @@
 ![Version](https://img.shields.io/badge/version-v1.0-blue)  ![Status](https://img.shields.io/badge/status-Published-brightgreen)  
 **Designed for accessibility and low-bandwidth environments.**
 
+Built as part of the [Applied AI Innovation and Research Enablement (AIRE) program](https://github.com/aire-program).
+
 Artificial intelligence isn’t just for engineers — it’s rapidly transforming the way scholars, educators, and students think, write, and create across every discipline.  
 This tutorial introduces AI literacy through the lens of the humanities and social sciences, showing how tools like Microsoft Copilot can become trusted partners in learning, research, and reflection.  
 
