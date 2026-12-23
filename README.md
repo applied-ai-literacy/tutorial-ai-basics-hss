@@ -29,16 +29,16 @@ By the end, you’ll have not only a foundational understanding of AI concepts b
 ---
 
 ## 1. Explore What AI Is — and Isn’t
-**What:** Open [Microsoft Learn’s Introduction to AI](https://learn.microsoft.com/en-us/training/modules/introduction-artificial-intelligence/).  
+**What:** Open [Microsoft Learn’s Introduction to AI concepts](https://learn.microsoft.com/en-us/training/modules/get-started-ai-fundamentals/).  
 **Why:** This provides a human-centered overview of AI concepts and their connection to Microsoft’s responsible AI principles.  
 **Validate:** You should be able to define artificial intelligence and name at least one real-world example relevant to your discipline.
 
 ---
 
 ## 2. Access Copilot in Microsoft Edge
-**What:** Open Microsoft Edge and click the **Copilot** icon in the sidebar.  
+**What:** Open Microsoft Edge and click the **Copilot** icon in the upper-right corner.  
 **Why:** Edge Copilot provides a conversational AI workspace where you can experiment with summarization, analysis, and explanation safely within your browser.  
-**Validate:** You should see a chat interface labeled “Microsoft Copilot” with a text input area and optional “More Precise / Balanced / Creative” settings.
+**Validate:** You should see a Copilot chat with a box to type in.
 
 ---
 
@@ -70,7 +70,8 @@ By the end, you’ll have not only a foundational understanding of AI concepts b
 **What:** Open PowerPoint, select **Home → Copilot**, and prompt:  
 > “Create three slides summarizing this text for a non-specialist audience.”  
 **Why:** PowerPoint Copilot supports multimodal learning design and visual storytelling, essential for academic communication.  
-**Validate:** The generated slides should have clear structure and accurate content summaries.
+**No Copilot in PowerPoint?** It depends on your Microsoft 365 license. Ask Copilot in Edge to outline three slides, then paste the text into PowerPoint.  
+**Validate:** The slides should have clear structure and accurate content summaries.
 
 ---
 
