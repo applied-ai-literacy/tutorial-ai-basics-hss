@@ -1,0 +1,19 @@
+# How this appears on Learn, the Wunderkammer Labs learning library. Change it here, not in Learn.
+title: AI Basics for the Humanities & Social Sciences
+description: Learn what AI is and is not, and how it works in everyday tools like Word and Edge. Then practice
+  using Copilot to summarize, analyze and explain a scholarly text responsibly.
+topics:
+  - ai-practice
+tools:
+  - Microsoft Copilot
+  - PowerPoint
+difficulty: Beginner
+duration: About 1 hour
+needs: A Microsoft account with access to Copilot, and a short text to work with.
+license:
+  name: MIT
+  path: LICENSE
+attachments:
+  - path: deliverables/REFLECTION.md
+    page: README.md
+    label: Reflection template
