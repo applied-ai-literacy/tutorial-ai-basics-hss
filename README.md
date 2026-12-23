@@ -81,7 +81,7 @@ By the end, you’ll have not only a foundational understanding of AI concepts b
 ---
 
 ## 8. Document Your Learning
-**What:** Create a brief reflection in `/deliverables/REFLECTION.md` using the template below.  
+**What:** Write a brief reflection using the template in [`/deliverables/REFLECTION.md`](deliverables/REFLECTION.md).  
 **Why:** Reflection consolidates learning and models metacognitive awareness — essential to Microsoft’s applied AI literacy goals.  
 **Validate:** Your file should include thoughtful examples of what you learned, how you validated AI output, and how you plan to use AI responsibly.
 
@@ -126,19 +126,3 @@ Faculty and instructors can remix this tutorial by:
 - Embedding this activity into a syllabus module on digital literacy or ethics.  
 - Pairing student reflections with group discussion or peer review in Teams or Moodle.  
 - Using Microsoft Learn for Educators to extend into credential-bearing modules.
-
----
-
-## Citation
-**APA:**  
-Watrall, E. (2025). *AI Basics for the Humanities & Social Sciences* (v1.0). Applied AI Literacy in the Humanities & Social Sciences – Global Pilot. GitHub. https://github.com/watrall/tutorial-ai-basics-hss  
-
-**BibTeX:**  
-```bibtex
-@misc{watrall2025aibasics,
-  author       = {Ethan Watrall},
-  title        = {AI Basics for the Humanities & Social Sciences},
-  year         = {2025},
-  howpublished = {\url{https://github.com/watrall/tutorial-ai-basics-hss}},
-  note         = {Applied AI Literacy in the Humanities \& Social Sciences – Global Pilot, Version 1.0}
-}
